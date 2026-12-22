@@ -1,0 +1,2 @@
+Mynew malware
+:D
